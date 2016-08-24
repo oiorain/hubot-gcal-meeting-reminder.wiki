@@ -9,6 +9,7 @@
 ```
 git commit --allow-empty -m "empty commit"
 git push heroku master
+need heroku restart -a app_name ?
 ```
 
 ## Create a patch and publish module
