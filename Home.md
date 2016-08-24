@@ -9,8 +9,14 @@
 ```
 git commit --allow-empty -m "empty commit"
 git push heroku master
-need heroku restart -a app_name ?
 ```
+
+Make sure your modules are not cached..
+```
+heroku config:set NODE_MODULES_CACHE=false
+```
+
+
 
 ## Create a patch and publish module
 
